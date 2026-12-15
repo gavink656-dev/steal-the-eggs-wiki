@@ -43,3 +43,33 @@ const totalImages = Object.values(wikiImageCategoryTotals).reduce(
   (sum, count) => sum + count,
   0
 );
+
+// 3. GITHUB REPO WATCHERS (cached per browser tab session)
+const WIKI_REPO_API = "https://api.github.com/repos/gavink656-dev/steal-the-eggs-wiki";
+const WATCHER_CACHE_KEY = "steal_the_eggs_watchers";
+
+async function fetchRepoWatcherCount(fallbackCount = 1) {
+  const cached = sessionStorage.getItem(WATCHER_CACHE_KEY);
+  if (cached !== null) {
+    const parsed = Number(cached);
+    return Number.isFinite(parsed) ? parsed : fallbackCount;
+  }
+
+  try {
+    const response = await fetch(WIKI_REPO_API);
+    if (!response.ok) {
+      throw new Error(`GitHub API error: ${response.status}`);
+    }
+
+    const repoData = await response.json();
+    const watchers =
+      typeof repoData.subscribers_count === "number"
+        ? repoData.subscribers_count
+        : fallbackCount;
+
+    sessionStorage.setItem(WATCHER_CACHE_KEY, String(watchers));
+    return watchers;
+  } catch (error) {
+    return fallbackCount;
+  }
+}
