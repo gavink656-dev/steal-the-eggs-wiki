@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 <div class="header-left">
                     <h3>
                         Steal the Eggs Wiki | 
-                        <a href="wiki_homepage.html">Homepage</a> | 
+                        <a href="index.html">Homepage</a> | 
                         <a href="content.html">Content</a>
                     </h3>
                 </div>
