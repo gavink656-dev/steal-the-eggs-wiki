@@ -1,0 +1,435 @@
+/* SECTIONS */
+header {
+  background-color: yellow;
+  text-align: left;
+  padding: 4px;
+}
+
+body {
+  background-color: white;
+  text-align: center;
+  padding: 0;
+}
+
+footer {
+  background-color: #995900;
+  text-align: left;
+  padding: 4px;
+  clear: both;
+}
+
+.page {
+  background-color: #00ff55;
+  text-align: center;
+  padding: 4px;
+}
+
+.navbox-container {
+  background-color: #00ff55;
+  /* Adjust to match your lime green tone */
+  color: #000000;
+}
+
+.navbox-link {
+  color: magenta;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+.navbox-link:hover {
+  color: black;
+  text-decoration: underline;
+}
+
+.navbox-link.missing {
+  color: red;
+}
+
+
+.navbox-container table {
+  width: 80%;
+}
+
+
+.leftText {
+  text-align: left;
+  text-indent: 5px;
+}
+
+.box {
+  background-color: #01bc3f;
+  text-align: center;
+  margin: 5px;
+  margin-left: 10%;
+  padding: 20px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.button {
+  background-color: yellow;
+  text-align: center;
+  margin: 10px;
+  padding: 4px;
+  width: 15%;
+  display: inline-block;
+}
+
+.rotateClockwise {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.rotateCounterClockwise {
+  /*
+-webkit-transform:rotate(-15deg);
+-moz-transform: rotate(-15deg);
+-ms-transform: rotate(-15deg);
+-o-transform: rotate(-15deg);
+transform: rotate(-15deg);
+*/
+  padding-left: 15px;
+  padding-right: 15px;
+
+}
+
+hr {
+  color: black;
+  border: 2px;
+  border-color: black;
+}
+
+/* TEXT */
+/* By the way, Helvetica was the default font used fot the Steal the Eggs title in Scratch 2.0, which it later had to be changed to Serif since Helvetica was no longer a font option in Scratch 3.0.*/
+h1 {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 75px;
+}
+
+h2 {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 45px;
+}
+
+h3 {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 25px;
+}
+
+h4 {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 20px;
+}
+
+p {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 20px;
+  text-align: left;
+  text-indent: 25px;
+}
+
+a {
+  /* color: magenta; */
+  color: magenta;
+  text-decoration: none;
+}
+
+a:hover {
+  color: black;
+  text-decoration: underline;
+}
+
+ul,
+li {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 20px;
+  text-align: left;
+}
+
+button {
+  font-family: helvetica, arial, georgia, serif;
+  border: 0;
+  padding: 5px;
+  margin: 4px;
+  background-color: yellow;
+  color: black;
+  width: 100px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover {
+  text-decoration: underline;
+}
+
+/* IMAGES */
+img {
+  border: 0px solid black;
+}
+
+.gallery-item {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+  /* Width to accommodate longer captions */
+  padding: 5px;
+  /* Adjusted padding for better alignment */
+}
+
+.thumb {
+  width: 100%;
+  height: 82px;
+  /* Set a fixed height for consistency */
+  display: flex;
+  align-items: flex-end;
+  /* Align images to the bottom */
+  justify-content: center;
+  /* Center images horizontally */
+}
+
+.gallery-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.gallery-caption {
+  font-size: 14px;
+  /* Adjusted font size for better readability */
+  margin-top: 10px;
+  /* Added margin for spacing between image and caption */
+  text-align: center;
+  text-indent: 0px;
+  /* Ensure no indent */
+}
+
+.centerText {
+  text-align: center;
+  text-indent: 0px;
+  /* Ensure no indent */
+}
+
+icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+table,
+th,
+td {
+  font-family: helvetica, arial, georgia, serif;
+  font-size: 20px;
+  border: 2px solid black;
+  border-collapse: collapse;
+  margin: 0 auto;
+  background-color: cyan;
+  padding: 4px;
+}
+
+/* Search Styling */
+.search-box {
+  position: relative;
+  display: inline-block;
+  margin-left: 20px;
+}
+
+#wikiSearch {
+  width: 350px;
+  padding: 5px;
+  border: 2px solid black;
+  font-family: "Helvetica", Arial, sans-serif;
+  /* Your nostalgia font */
+}
+
+#searchResults {
+  position: absolute;
+  background: white;
+  border: 0px solid black;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+#searchResults li a {
+  color: black;
+  display: hidden;
+  padding: 5px;
+  text-decoration: none;
+  font-size: small;
+}
+
+#searchResults li a:hover {
+  color: blue;
+}
+
+/* Only show border when there is at least one result */
+#searchResults:not(:empty) {
+  border: 2px solid black;
+  display: block;
+}
+
+/* header-flex-container handles the "Split" layout */
+.header-flex-container {
+  display: flex;
+  justify-content: space-between;
+  /* This pushes one left and one right */
+  align-items: center;
+  /* Vertically centers the text and input */
+  background-color: yellow;
+  /* Your Scratch Yellow */
+  padding: 10px 20px;
+}
+
+.header-left h3 {
+  margin: 0;
+  font-family: "Helvetica", Arial, sans-serif;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+/* Ensure the search results dropdown stays aligned to the right box */
+.search-box {
+  position: relative;
+}
+
+/* Modern Wiki Infobox */
+.infobox {
+  float: right;
+  /* This is the magic: text will wrap on the left */
+  width: 350px;
+  /* Fixed width keeps it looking consistent */
+  background-color: cyan;
+  /* Your nostalgic Light Blue */
+  border: 2px solid black;
+  margin-left: 20px;
+  /* Space between text and table */
+  margin-bottom: 20px;
+  font-family: "Helvetica", Arial, sans-serif;
+  border-collapse: collapse;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 8px;
+  border: 1px solid black;
+}
+
+.infobox td {
+  padding: 8px;
+  border: 1px solid black;
+  vertical-align: top;
+}
+
+.infobox-title {
+  text-align: center !important;
+  font-size: 1.2em;
+  background-color: yellow !important;
+  /* Scratch Yellow for the header */
+}
+
+/* The Grid Container */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Individual Category Cards */
+.cat-card {
+  background-color: #32ff32;
+  /* Lime Green */
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.1s;
+  /* Tiny "Scratch" button feel */
+}
+
+.cat-card:hover {
+  background-color: #ffff00;
+  /* Yellow on hover */
+  transform: scale(1.05);
+}
+
+.cat-card img {
+  margin-bottom: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Update your Minor Categories list */
+.minor-cat-list {
+  column-count: 3;
+  /* Automatically splits the list into 3 columns */
+  column-gap: 20px;
+  list-style-type: square;
+}
+
+.minor-cat-list li {
+  margin-bottom: 8px;
+  break-inside: avoid-column;
+  /* Keeps links from splitting across columns */
+}
+
+/* Layout for the minor category columns */
+.minor-category-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  /* Allows columns to drop down on mobile screens */
+  gap: 20px;
+  padding: 10px;
+}
+
+.category-group {
+  flex: 1;
+  /* Makes all columns equal width */
+  min-width: 150px;
+}
+
+/* Sub-headers for the groups */
+.category-group h4 {
+  color: black;
+  /* Lime Green to match your new 'Usage' sub-headers */
+  border-bottom: 2px solid black;
+  margin-bottom: 10px;
+  font-family: "Helvetica", Arial, sans-serif;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+}
+
+.category-group ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.category-group li {
+  margin-bottom: 5px;
+}
+
+/* Keeps tables from centering when they are inside the flow container */
+.wiki-flow-container table {
+    margin: 0 !important; 
+    display: table;
+}
