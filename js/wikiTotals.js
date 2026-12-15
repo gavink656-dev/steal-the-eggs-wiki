@@ -1,5 +1,6 @@
 // js/wikiTotals.js
 
+// 1. ARTICLES
 const wikiArticleLists = {
   ammo: [],
   characters: [],
@@ -8,8 +9,7 @@ const wikiArticleLists = {
   weapons: []
 };
 
-// Individual category totals
-const wikiCategoryTotals = {
+const wikiArticleCategoryTotals = {
   ammo: wikiArticleLists.ammo.length,
   characters: wikiArticleLists.characters.length,
   games: wikiArticleLists.games.length,
@@ -17,8 +17,29 @@ const wikiCategoryTotals = {
   weapons: wikiArticleLists.weapons.length
 };
 
-// Combined total of all category lists
-const totalArticles = Object.values(wikiCategoryTotals).reduce(
+const totalArticles = Object.values(wikiArticleCategoryTotals).reduce(
+  (sum, count) => sum + count,
+  0
+);
+
+// 2. IMAGES
+const wikiImageLists = {
+  ammo: [],
+  characters: ["character_kingPig-face.png"],
+  thumbnails: [],
+  troops: [],
+  weapons: []
+};
+
+const wikiImageCategoryTotals = {
+  ammo: wikiImageLists.ammo.length,
+  characters: wikiImageLists.characters.length,
+  thumbnails: wikiImageLists.thumbnails.length,
+  troops: wikiImageLists.troops.length,
+  weapons: wikiImageLists.weapons.length
+};
+
+const totalImages = Object.values(wikiImageCategoryTotals).reduce(
   (sum, count) => sum + count,
   0
 );
