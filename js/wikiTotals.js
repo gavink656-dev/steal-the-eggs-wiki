@@ -4,7 +4,7 @@
 const wikiArticleLists = {
   ammo: [],
   characters: [],
-  games: [],
+  games: ["games_ste1.html"],
   troops: [],
   weapons: []
 };
