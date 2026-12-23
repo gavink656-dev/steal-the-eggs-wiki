@@ -26,9 +26,25 @@ const totalArticles = Object.values(wikiArticleCategoryTotals).reduce(
 const wikiImageLists = {
   ammo: [],
   characters: ["character_kingPig-face.png"],
-  thumbnails: [],
+  thumbnails: ["ste1-goldRush.png",
+              "ste1-thumbnail.png"],
   troops: [],
-  weapons: []
+  weapons: ["weapon_blockbusterPistol.png",
+            "weapon_bomb.png",
+            "weapon_bulletproofShield.png",
+            "weapon_cudgel.png",
+            "weapon_dynamite.png",
+            "weapon_fnFAL.png",
+            "weapon_fnP90(PorkChopCustom).png",
+            "weapon_ironBattleAxe.png",
+            "weapon_ironBroadsword.png",
+            "weapon_ironShield.png",
+            "weapon_ironShortsword.png",
+            "weapon_ironPitchfork.png",
+            "weapon_metalPipe.png",
+            "weapon_steyrAUG.png",
+            "weapon_stoneHammer.png",
+            "weapon_woodenBat.png"]
 };
 
 const wikiImageCategoryTotals = {
