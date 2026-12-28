@@ -54,9 +54,9 @@ const wikiImageLists = {
             "weapon_woodenBat.png"],
   other: ["perk_aggressive-Relentless",
           "perk_healing-GetALife",
-          "perk_healing-LastStand,"
-          "perk_passive-ToughGuy,"
-          "projectile_fireball,"
+          "perk_healing-LastStand",
+          "perk_passive-ToughGuy",
+          "projectile_fireball",
           "rank_pi_k-king_of_piggy_island"
 ]
 };
