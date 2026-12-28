@@ -3,7 +3,8 @@
 // 1. ARTICLES
 const wikiArticleLists = {
   ammo: [],
-  characters: [],
+  characters: ["characters_kingPig",
+              "characters_p1"],
   games: ["games_ste1.html"],
   troops: [],
   weapons: []
@@ -25,7 +26,10 @@ const totalArticles = Object.values(wikiArticleCategoryTotals).reduce(
 // 2. IMAGES
 const wikiImageLists = {
   ammo: [],
-  characters: ["character_kingPig-face.png"],
+  characters: ["character_kingPigEmotional-laserShoot",
+              "character_kingPig-face.png",
+              "character_kingPig-idle",
+              "character_p1-idle"],
   thumbnails: ["ste1-goldRush.png",
               "ste1-thumbnail.png"],
   troops: [],
@@ -33,6 +37,9 @@ const wikiImageLists = {
             "weapon_bomb.png",
             "weapon_bulletproofShield.png",
             "weapon_cudgel.png",
+            "weapon_directionalAttack-diagonal",
+            "weapon_directionalAttack-down",
+            "weapon_quickAttack",
             "weapon_dynamite.png",
             "weapon_fnFAL.png",
             "weapon_fnP90(PorkChopCustom).png",
@@ -44,7 +51,14 @@ const wikiImageLists = {
             "weapon_metalPipe.png",
             "weapon_steyrAUG.png",
             "weapon_stoneHammer.png",
-            "weapon_woodenBat.png"]
+            "weapon_woodenBat.png"],
+  other: ["perk_aggressive-Relentless",
+          "perk_healing-GetALife",
+          "perk_healing-LastStand,"
+          "perk_passive-ToughGuy,"
+          "projectile_fireball,"
+          "rank_pi_k-king_of_piggy_island"
+]
 };
 
 const wikiImageCategoryTotals = {
@@ -52,7 +66,8 @@ const wikiImageCategoryTotals = {
   characters: wikiImageLists.characters.length,
   thumbnails: wikiImageLists.thumbnails.length,
   troops: wikiImageLists.troops.length,
-  weapons: wikiImageLists.weapons.length
+  weapons: wikiImageLists.weapons.length,
+  other: wikiImageLists.other.length
 };
 
 const totalImages = Object.values(wikiImageCategoryTotals).reduce(
